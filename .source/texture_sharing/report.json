@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-05",
+  "scope": "assets/ runtime files only; excludes .source, documentation and ZIP overhead",
+  "assets": {
+    "before_bytes": 85068118,
+    "after_bytes": 56257015
+  },
+  "png": {
+    "before_bytes": 64101897,
+    "after_bytes": 35316080,
+    "before_count": 1294,
+    "after_count": 1186
+  },
+  "games": {
+    "sanguosha": {
+      "png_before": 34221092,
+      "png_after": 16292806
+    },
+    "skull": {
+      "png_before": 10017910,
+      "png_after": 5467447
+    },
+    "love_letter": {
+      "png_before": 6343276,
+      "png_after": 1279336
+    },
+    "splendor": {
+      "png_before": 2068005,
+      "png_after": 824877
+    }
+  },
+  "missing_texture_references": [],
+  "verification": {
+    "checks": 33227,
+    "all_font_glyphs": 14016,
+    "retained_pngs_identical": 1117,
+    "missing_references": 0,
+    "png_bytes": 35316080
+  },
+  "native_tests": {
+    "sanguosha_rules": {
+      "passed": 778,
+      "failed": [],
+      "errors": [],
+      "finished": true,
+      "exit_code": 0
+    },
+    "sanguosha_players": {
+      "passed": 203,
+      "errors": [],
+      "finished": true,
+      "exit_code": 0
+    },
+    "love_letter_ui": {
+      "passed": 172,
+      "failed": [],
+      "errors": [],
+      "finished": true,
+      "exit_code": 0
+    },
+    "splendor_hud": {
+      "passed": 65,
+      "failed": [],
+      "errors": [],
+      "finished": true,
+      "exit_code": 0
+    }
+  },
+  "asset_rebuild": {
+    "files": 5124,
+    "changes": []
+  },
+  "partial_rebuild": {
+    "files": 5124,
+    "changes": []
+  },
+  "removed_runtime_pngs": [
+    "assets/card/textures/font/love_letter/baron.png",
+    "assets/card/textures/font/love_letter/baron_selected.png",
+    "assets/card/textures/font/love_letter/chancellor.png",
+    "assets/card/textures/font/love_letter/chancellor_selected.png",
+    "assets/card/textures/font/love_letter/countess.png",
+    "assets/card/textures/font/love_letter/countess_selected.png",
+    "assets/card/textures/font/love_letter/guard.png",
+    "assets/card/textures/font/love_letter/guard_selected.png",
+    "assets/card/textures/font/love_letter/handmaid.png",
+    "assets/card/textures/font/love_letter/handmaid_selected.png",
+    "assets/card/textures/font/love_letter/king.png",
+    "assets/card/textures/font/love_letter/king_selected.png",
+    "assets/card/textures/font/love_letter/priest.png",
+    "assets/card/textures/font/love_letter/priest_selected.png",
+    "assets/card/textures/font/love_letter/prince.png",
+    "assets/card/textures/font/love_letter/prince_selected.png",
+    "assets/card/textures/font/love_letter/princess.png",
+    "assets/card/textures/font/love_letter/princess_selected.png",
+    "assets/card/textures/font/love_letter/spy.png",
+    "assets/card/textures/font/love_letter/spy_selected.png",
+    "assets/card/textures/font/sanguosha/back_dialog.png",
+    "assets/card/textures/font/sanguosha/windows/heroes_0.png",
+    "assets/card/textures/font/sanguosha/windows/other_0.png",
+    "assets/card/textures/font/sanguosha/windows/other_1.png",
+    "assets/card/textures/font/sanguosha/windows/other_2.png",
+    "assets/card/textures/font/sanguosha/windows/public_0.png",
+    "assets/card/textures/font/sanguosha/windows/public_1.png",
+    "assets/card/textures/font/sanguosha/windows/public_2.png",
+    "assets/card/textures/font/sanguosha/windows/public_3.png",
+    "assets/card/textures/font/sanguosha/windows/public_4.png",
+    "assets/card/textures/font/splendor/back/tier1.png",
+    "assets/card/textures/font/splendor/back/tier2.png",
+    "assets/card/textures/font/splendor/back/tier3.png",
+    "assets/card/textures/font/splendor/bag.png",
+    "assets/card/textures/font/splendor/icon.png",
+    "assets/card/textures/font/splendor/noble/diamond_onyx.png",
+    "assets/card/textures/font/splendor/noble/diamond_ruby_onyx.png",
+    "assets/card/textures/font/splendor/noble/diamond_sapphire.png",
+    "assets/card/textures/font/splendor/noble/diamond_sapphire_emerald.png",
+    "assets/card/textures/font/splendor/noble/diamond_sapphire_onyx.png",
+    "assets/card/textures/font/splendor/noble/emerald_ruby.png",
+    "assets/card/textures/font/splendor/noble/emerald_ruby_onyx.png",
+    "assets/card/textures/font/splendor/noble/ruby_onyx.png",
+    "assets/card/textures/font/splendor/noble/sapphire_emerald.png",
+    "assets/card/textures/font/splendor/noble/sapphire_emerald_ruby.png",
+    "assets/card/textures/font/splendor/points.png",
+    "assets/card/textures/font/splendor/tier1/diamond_01.png",
+    "assets/card/textures/font/splendor/tier1/diamond_02.png",
+    "assets/card/textures/font/splendor/tier1/diamond_03.png",
+    "assets/card/textures/font/splendor/tier1/diamond_04.png",
+    "assets/card/textures/font/splendor/tier1/diamond_05.png",
+    "assets/card/textures/font/splendor/tier1/diamond_06.png",
+    "assets/card/textures/font/splendor/tier1/diamond_07.png",
+    "assets/card/textures/font/splendor/tier1/diamond_08.png",
+    "assets/card/textures/font/splendor/tier1/emerald_01.png",
+    "assets/card/textures/font/splendor/tier1/emerald_02.png",
+    "assets/card/textures/font/splendor/tier1/emerald_03.png",
+    "assets/card/textures/font/splendor/tier1/emerald_04.png",
+    "assets/card/textures/font/splendor/tier1/emerald_05.png",
+    "assets/card/textures/font/splendor/tier1/emerald_06.png",
+    "assets/card/textures/font/splendor/tier1/emerald_07.png",
+    "assets/card/textures/font/splendor/tier1/emerald_08.png",
+    "assets/card/textures/font/splendor/tier1/onyx_01.png",
+    "assets/card/textures/font/splendor/tier1/onyx_02.png",
+    "assets/card/textures/font/splendor/tier1/onyx_03.png",
+    "assets/card/textures/font/splendor/tier1/onyx_04.png",
+    "assets/card/textures/font/splendor/tier1/onyx_05.png",
+    "assets/card/textures/font/splendor/tier1/onyx_06.png",
+    "assets/card/textures/font/splendor/tier1/onyx_07.png",
+    "assets/card/textures/font/splendor/tier1/onyx_08.png",
+    "assets/card/textures/font/splendor/tier1/ruby_01.png",
+    "assets/card/textures/font/splendor/tier1/ruby_02.png",
+    "assets/card/textures/font/splendor/tier1/ruby_03.png",
+    "assets/card/textures/font/splendor/tier1/ruby_04.png",
+    "assets/card/textures/font/splendor/tier1/ruby_05.png",
+    "assets/card/textures/font/splendor/tier1/ruby_06.png",
+    "assets/card/textures/font/splendor/tier1/ruby_07.png",
+    "assets/card/textures/font/splendor/tier1/ruby_08.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_01.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_02.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_03.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_04.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_05.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_06.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_07.png",
+    "assets/card/textures/font/splendor/tier1/sapphire_08.png",
+    "assets/card/textures/font/splendor/tier2/diamond_01.png",
+    "assets/card/textures/font/splendor/tier2/diamond_02.png",
+    "assets/card/textures/font/splendor/tier2/diamond_03.png",
+    "assets/card/textures/font/splendor/tier2/diamond_04.png",
+    "assets/card/textures/font/splendor/tier2/diamond_05.png",
+    "assets/card/textures/font/splendor/tier2/diamond_06.png",
+    "assets/card/textures/font/splendor/tier2/emerald_01.png",
+    "assets/card/textures/font/splendor/tier2/emerald_02.png",
+    "assets/card/textures/font/splendor/tier2/emerald_03.png",
+    "assets/card/textures/font/splendor/tier2/emerald_04.png",
+    "assets/card/textures/font/splendor/tier2/emerald_05.png",
+    "assets/card/textures/font/splendor/tier2/emerald_06.png",
+    "assets/card/textures/font/splendor/tier2/onyx_01.png",
+    "assets/card/textures/font/splendor/tier2/onyx_02.png",
+    "assets/card/textures/font/splendor/tier2/onyx_03.png",
+    "assets/card/textures/font/splendor/tier2/onyx_04.png",
+    "assets/card/textures/font/splendor/tier2/onyx_05.png",
+    "assets/card/textures/font/splendor/tier2/onyx_06.png",
+    "assets/card/textures/font/splendor/tier2/ruby_01.png",
+    "assets/card/textures/font/splendor/tier2/ruby_02.png",
+    "assets/card/textures/font/splendor/tier2/ruby_03.png",
+    "assets/card/textures/font/splendor/tier2/ruby_04.png",
+    "assets/card/textures/font/splendor/tier2/ruby_05.png",
+    "assets/card/textures/font/splendor/tier2/ruby_06.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_01.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_02.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_03.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_04.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_05.png",
+    "assets/card/textures/font/splendor/tier2/sapphire_06.png",
+    "assets/card/textures/font/splendor/tier3/diamond_01.png",
+    "assets/card/textures/font/splendor/tier3/diamond_02.png",
+    "assets/card/textures/font/splendor/tier3/diamond_03.png",
+    "assets/card/textures/font/splendor/tier3/diamond_04.png",
+    "assets/card/textures/font/splendor/tier3/emerald_01.png",
+    "assets/card/textures/font/splendor/tier3/emerald_02.png",
+    "assets/card/textures/font/splendor/tier3/emerald_03.png",
+    "assets/card/textures/font/splendor/tier3/emerald_04.png",
+    "assets/card/textures/font/splendor/tier3/onyx_01.png",
+    "assets/card/textures/font/splendor/tier3/onyx_02.png",
+    "assets/card/textures/font/splendor/tier3/onyx_03.png",
+    "assets/card/textures/font/splendor/tier3/onyx_04.png",
+    "assets/card/textures/font/splendor/tier3/ruby_01.png",
+    "assets/card/textures/font/splendor/tier3/ruby_02.png",
+    "assets/card/textures/font/splendor/tier3/ruby_03.png",
+    "assets/card/textures/font/splendor/tier3/ruby_04.png",
+    "assets/card/textures/font/splendor/tier3/sapphire_01.png",
+    "assets/card/textures/font/splendor/tier3/sapphire_02.png",
+    "assets/card/textures/font/splendor/tier3/sapphire_03.png",
+    "assets/card/textures/font/splendor/tier3/sapphire_04.png",
+    "assets/card/textures/font/splendor/token/diamond.png",
+    "assets/card/textures/font/splendor/token/emerald.png",
+    "assets/card/textures/font/splendor/token/gold.png",
+    "assets/card/textures/font/splendor/token/onyx.png",
+    "assets/card/textures/font/splendor/token/ruby.png",
+    "assets/card/textures/font/splendor/token/sapphire.png",
+    "assets/card/textures/item/love_letter/baron_selected.png",
+    "assets/card/textures/item/love_letter/chancellor_selected.png",
+    "assets/card/textures/item/love_letter/countess_selected.png",
+    "assets/card/textures/item/love_letter/guard_selected.png",
+    "assets/card/textures/item/love_letter/handmaid_selected.png",
+    "assets/card/textures/item/love_letter/king_selected.png",
+    "assets/card/textures/item/love_letter/portraits.png",
+    "assets/card/textures/item/love_letter/priest_selected.png",
+    "assets/card/textures/item/love_letter/prince_selected.png",
+    "assets/card/textures/item/love_letter/princess_selected.png",
+    "assets/card/textures/item/love_letter/spy_selected.png",
+    "assets/card/textures/item/skull/set1/back_hand.png",
+    "assets/card/textures/item/skull/set1/flower_hand.png",
+    "assets/card/textures/item/skull/set1/skull_hand.png",
+    "assets/card/textures/item/skull/set2/back_hand.png",
+    "assets/card/textures/item/skull/set2/flower_hand.png",
+    "assets/card/textures/item/skull/set2/skull_hand.png",
+    "assets/card/textures/item/skull/set3/back_hand.png",
+    "assets/card/textures/item/skull/set3/flower_hand.png",
+    "assets/card/textures/item/skull/set3/skull_hand.png",
+    "assets/card/textures/item/skull/set4/back_hand.png",
+    "assets/card/textures/item/skull/set4/flower_hand.png",
+    "assets/card/textures/item/skull/set4/skull_hand.png",
+    "assets/card/textures/item/skull/set5/back_hand.png",
+    "assets/card/textures/item/skull/set5/flower_hand.png",
+    "assets/card/textures/item/skull/set5/skull_hand.png",
+    "assets/card/textures/item/skull/set6/back_hand.png",
+    "assets/card/textures/item/skull/set6/flower_hand.png",
+    "assets/card/textures/item/skull/set6/skull_hand.png",
+    "assets/card/textures/item/skull/set7/back_hand.png",
+    "assets/card/textures/item/skull/set7/flower_hand.png",
+    "assets/card/textures/item/skull/set7/skull_hand.png",
+    "assets/card/textures/item/skull/set8/back_hand.png",
+    "assets/card/textures/item/skull/set8/flower_hand.png",
+    "assets/card/textures/item/skull/set8/skull_hand.png"
+  ],
+  "remaining_exact_duplicate_bytes": 314618,
+  "retained_small_candidates": [
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/alchemist.png",
+      "bytes": 11898,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "2d2737b1e48a6a630fbcc1b13c8073642b19e1f7d7f44898de5c42cb2e6a6a04",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/baba-yaga.png",
+      "bytes": 9992,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "29abe8f65cb71cec26e15029e8cac5751560aa78a17a07a91a96c0d7d35f6b61",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/banana.png",
+      "bytes": 8159,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "a11543e4b95256e334583e838edc499cba54fa66e16743bd2a1f80557e205ff7",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/blimp.png",
+      "bytes": 11529,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "cfa23a8ea7b38c274591012bd191ee020a121118c58ba886db69df400314da20",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/centaur.png",
+      "bytes": 8986,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "550cf77f099cea82983f577ec96da76fe27256f1d3efa153d99ba7927abd13e9",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/cheerleader.png",
+      "bytes": 13356,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "74cbba46b1d46ab28f18759ae4b8c56a8005e4ebecb8d16fa07be80f805cf8b1",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/coach.png",
+      "bytes": 10107,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "8ecbf5c8e71806914198868682fc04dded8608a81177837fceab375d287a3799",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/copycat.png",
+      "bytes": 10560,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "b99fb8e0afdb1ad9beead8b7918c2118c58fbbd9463c5be2554ffcca7ae39272",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/dicemonger.png",
+      "bytes": 10679,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "fcf4886ffdf0330ba3c32fabda44ef0b30ae430690af8cfafd8812927bfeea67",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/duelist.png",
+      "bytes": 10568,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "44dc1f6cb8ce3b4140b0e31f6d3be94c5cb48edd3284f9835d0a9bba42e84c5e",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/egg.png",
+      "bytes": 9917,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "143f949730450a1f93aababcef154a9afb078a142ea51ad9bd772f3dec49d35e",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/flip-flop.png",
+      "bytes": 9143,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "504fcb9701cbc8da2171463da03f8c61d1efb8b4ae3bc7049e8d97349b38b897",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/genius.png",
+      "bytes": 11074,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "06ee02d09a487499763247bd91914e0733f9d4b9131fb8c837d6adac7ff4844d",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/gunk.png",
+      "bytes": 11584,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "9bc96f3fa9112bb838d40985e09fdc5b612f03c519a8e95c30ea8870758363b8",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/hare.png",
+      "bytes": 8881,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "c636b32b73b274f72bd8e2f787b74f2b08a406613466955c6f594a43e728260d",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/heckler.png",
+      "bytes": 11344,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "c0da662ff3d10ee3cc66f414f263d0f9eb8daf2dae71666da9b3244075c1172f",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/huge-baby.png",
+      "bytes": 10699,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "f47dcbbdf50518aee94b17aa7e799e2256a22c587da4fa3bed16192f94099d97",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/hypnotist.png",
+      "bytes": 9449,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "55262c9dd5434fb158c64e1a557181f0dda585a3326860b41d790f2ee7120eec",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/inchworm.png",
+      "bytes": 10342,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "2f3d258bc582d47a72de5c0a0219e74067c77cf72694eedec31f1c607bc6e6b3",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/lackey.png",
+      "bytes": 11914,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "e5690240f7b92897c14620abbe3a92a31fe752d6d658031c31d0100eefdf6b54",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/leaptoad.png",
+      "bytes": 10866,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "266c708d5c428b981445a032e17f81da8a422e7103c3e651ca90e14b81ed90fd",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/legs.png",
+      "bytes": 7671,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "c682d3a99b8ca6dc248a2b00f409acd31e8248be4324118fd3147d7783002322",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/lovable-loser.png",
+      "bytes": 11311,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "77f9377457c51d50169eab5e2a10c6864a9c807044245a10c5a37b40c4b7c063",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/magician.png",
+      "bytes": 10408,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "fe6955a05db9d0f97ed512d80110e82bf6f2c15c3c5a7fc4af6a61a924957858",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/mastermind.png",
+      "bytes": 11626,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "813682aab4261b302b93bdf3068684b7843ea24a445155aa41d62c374eb3c16f",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/mouth.png",
+      "bytes": 10583,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "9e6d1c57dfce4cdffae9adc1759d0dfcad9880d4f5657270118feebef83fe364",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/party-animal.png",
+      "bytes": 10992,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "a8862bf0396e900a586ab80ef5cebebd89c3215eaf80c323a7eee02f199d0afb",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/rocket-scientist.png",
+      "bytes": 9228,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "4c8a109ac6f3158336247a137dd98545cde5ff32ba4dedf741768005a0578218",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/romantic.png",
+      "bytes": 9112,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "784d025590901406d1819f4ce4c4b48181f06b75c0e8ba9f7ab4e27a8ce166f0",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/scoocher.png",
+      "bytes": 9969,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "4dffd5357525143d21d18f5340898349838090f718bbc3b6312d707daaeac921",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/sisyphus.png",
+      "bytes": 10067,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "2095b0d7531b08002f8eecab5f256efeb5cc6fd3201dffdd9e0648408a674fac",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/skipper.png",
+      "bytes": 11930,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "3ebe29d4a14dab4f6a7395192028983ea129bf93f2305dbfe980d89fd33ac515",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/stickler.png",
+      "bytes": 8274,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "bdf2b4688327f506959481316098ede97af3dcef52f67cf74917a1188217f4c0",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/suckerfish.png",
+      "bytes": 8801,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "1a7c0183827023d654159971133effd94c5c4611903089795f2cc1cefe6e4b0f",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/third-wheel.png",
+      "bytes": 9987,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "c3b6e986c2dddb4059c0fd0cdfdc9ed7729cc5786c42aed8626f406766eb2390",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/portrait/twin.png",
+      "bytes": 9453,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "4d1eb77811320a6116c1ce0ed521dbfb5eb4679f035fbc08e5a94786e3182fae",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/magical_athlete/prop/trophy.png",
+      "bytes": 1807,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "80b176a71e952edf6ddda2b5a649cc956743aa381e02f1b905528935f9ec9919",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/splendor/bag.png",
+      "bytes": 1246,
+      "size": [
+        128,
+        128
+      ],
+      "rgba_sha256": "8443acd780d2fe3f488ab1edc2a0f110855bb166bdfd3f8bbe448b2c990a6dde",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/item/splendor/points.png",
+      "bytes": 465,
+      "size": [
+        64,
+        64
+      ],
+      "rgba_sha256": "16321f7a7d621dc68e5dd3e4f88ec9b3160ec61c3a9555116cd53cc8836be284",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/table_skin/nyaa/af/af005.png",
+      "bytes": 444,
+      "size": [
+        32,
+        32
+      ],
+      "rgba_sha256": "1802c8ef3458546ec1270ba2afc221d8ebc132d96f52f588e695fdee3d7f290e",
+      "references": 0
+    },
+    {
+      "path": "assets/card/textures/table_skin/nyaa/psfun/cup.png",
+      "bytes": 278,
+      "size": [
+        16,
+        16
+      ],
+      "rgba_sha256": "43442ec9fb2f816d38652d894f8f3d917bad62ac69f72ad753d40bc0907d9869",
+      "references": 0
+    }
+  ],
+  "overflow_hud": "Original thumbnail atlas, four size fonts and layout retained; nine files verified byte-identical.",
+  "skull_rebuild": {
+    "files": 5124,
+    "changes": []
+  },
+  "client_layout": {
+    "cases": 1433,
+    "assertions": 97037,
+    "native_padding": 4,
+    "reproduced_old_padding_wrap": true,
+    "errors": 0,
+    "scope": "Native 26.2 Font/FocusableTextWidget wrapping and centering with resource glyph metrics; no GPU or live screenshot"
+  }
+}
