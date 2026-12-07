@@ -4,6 +4,13 @@
     "property": "minecraft:display_context",
     "cases": [
       {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "card:item/skull/set3/flower_gui"
+        }
+      },
+      {
         "when": [
           "thirdperson_righthand",
           "thirdperson_lefthand"
@@ -14,7 +21,10 @@
         }
       },
       {
-        "when": "none",
+        "when": [
+          "none",
+          "on_shelf"
+        ],
         "model": {
           "type": "minecraft:model",
           "model": "card:item/skull/set3/flower_table"

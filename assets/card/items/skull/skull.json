@@ -12,6 +12,16 @@
           "type": "minecraft:model",
           "model": "card:item/skull/back"
         }
+      },
+      {
+        "when": [
+          "none",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "card:item/skull/skull_table"
+        }
       }
     ],
     "fallback": {
