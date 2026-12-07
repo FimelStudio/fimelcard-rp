@@ -30,4 +30,4 @@ Table furniture and chess-piece geometry use the 16bit team's [NyaaWork assets](
 
 ## License
 
-Free play, use, modification, and sharing are allowed. Modifications and redistribution must retain author credits, identify an original repository or release page, and preserve the license notice. Selling the pack or directly charging for gameplay is prohibited; ordinary file-host sharing, platform advertising, and revenue sharing are allowed. See the [English license](LICENSE.en.md) / [中文许可](LICENSE.md). Separately identified third-party material keeps its original license.
+Free play, use, modification, and sharing are allowed. Modifications and redistribution must retain author credits, identify an original repository or release page, and preserve the license notice. Selling the pack or directly charging for gameplay is prohibited; ordinary file-host sharing, platform advertising, and revenue sharing are allowed. See the [license](LICENSE.md). Separately identified third-party material keeps its original license.
