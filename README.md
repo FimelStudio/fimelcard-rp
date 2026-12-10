@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-Minecraft Java 26.2 的 Fimel Card 配套资源包，放入客户端 `resourcepacks` 并启用；更新后按 `F3+T`。
+Minecraft Java 26.2 的 Fimel Card 配套资源包，放入客户端 `resourcepacks` 并启用；更新后按 `F3+T`。作者：歪浪Ylong、水晶Cesmos、橙子炒面包。
 
-内置简体中文和英语语言。
+内置简体中文和English(US)。
 
-[下载数据包和资源包](https://studiofimel.com/#/works/fimel-card) · [完整文档](https://github.com/FimelStudio/fimelcard-dp/blob/main/docs/README.md) · [数据包仓库](https://github.com/FimelStudio/fimelcard-dp) · [资源包仓库](https://github.com/FimelStudio/fimelcard-rp)
+[下载数据包和资源包](https://studiofimel.com/works/fimel-card) · [完整文档](https://github.com/FimelStudio/fimelcard-dp/blob/main/docs/README.md) · [数据包仓库](https://github.com/FimelStudio/fimelcard-dp) · [资源包仓库](https://github.com/FimelStudio/fimelcard-rp)
 
 ## 兼容性
 
