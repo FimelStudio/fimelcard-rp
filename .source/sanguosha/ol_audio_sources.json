@@ -1,0 +1,937 @@
+{
+  "game": "三国杀 OL",
+  "scope": "new_generals_only",
+  "attribution": "配音版权归游卡及原权利人所有；武将与技能映射参考三国杀OL BWIKI，音频来自官方游戏CDN。",
+  "assets": [
+    {
+      "hero": "xiahouyuan",
+      "skill": "shensu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/28xiahouyuan/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%8F%E4%BE%AF%E6%B8%8A",
+      "path": "ol/audio/skill/shensu1.mp3",
+      "destination": "skill/shensu1.ogg",
+      "sha256": "f91f1d1581542720f47bb2d46adeadf6fdf9ab22debd5bbb9630bb000dbfd2ec"
+    },
+    {
+      "hero": "xiahouyuan",
+      "skill": "shensu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/28xiahouyuan/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%8F%E4%BE%AF%E6%B8%8A",
+      "path": "ol/audio/skill/shensu2.mp3",
+      "destination": "skill/shensu2.ogg",
+      "sha256": "3df20602eea1de18339e71d436d2b475ddd9c429b823f590f76872f0e6ed5576"
+    },
+    {
+      "hero": "xiahouyuan",
+      "skill": "death/xiahouyuan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/28xiahouyuan/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%8F%E4%BE%AF%E6%B8%8A",
+      "path": "ol/audio/death/xiahouyuan.mp3",
+      "destination": "death/xiahouyuan.ogg",
+      "sha256": "8750c7deaec6960a181d2425d4c2aee8b89de326d57700ea3ef61ee9a4b2fc04"
+    },
+    {
+      "hero": "dianwei",
+      "skill": "qiangxi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/34dianwei/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%85%B8%E9%9F%A6",
+      "path": "ol/audio/skill/qiangxi1.mp3",
+      "destination": "skill/qiangxi1.ogg",
+      "sha256": "d9b51eac1b1736df044e59a9e4f761689bbc16956dfaec647aea5fd2013e2646"
+    },
+    {
+      "hero": "dianwei",
+      "skill": "qiangxi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/34dianwei/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%85%B8%E9%9F%A6",
+      "path": "ol/audio/skill/qiangxi2.mp3",
+      "destination": "skill/qiangxi2.ogg",
+      "sha256": "64b29aae15ed46bd0774335fae97e070688ecbb13eec1443c22315c30cd2b3a6"
+    },
+    {
+      "hero": "dianwei",
+      "skill": "death/dianwei",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/34dianwei/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%85%B8%E9%9F%A6",
+      "path": "ol/audio/death/dianwei.mp3",
+      "destination": "death/dianwei.ogg",
+      "sha256": "e37b600be00e842acbf4514e9c1a6f87e5b051a2fcdcd94ff74cf5fa5b4968a0"
+    },
+    {
+      "hero": "huangzhong",
+      "skill": "liegong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/61huangzhong/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%BB%84%E5%BF%A0",
+      "path": "ol/audio/skill/liegong1.mp3",
+      "destination": "skill/liegong1.ogg",
+      "sha256": "b3bdb301c843a3a1de748d942d6bdda10005ff86065a065ba10130c025771bb1"
+    },
+    {
+      "hero": "huangzhong",
+      "skill": "liegong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/61huangzhong/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%BB%84%E5%BF%A0",
+      "path": "ol/audio/skill/liegong2.mp3",
+      "destination": "skill/liegong2.ogg",
+      "sha256": "92ce12b4643d10b611ee9fed865c1695787e0df24a04b92c167231dcd483218a"
+    },
+    {
+      "hero": "huangzhong",
+      "skill": "death/huangzhong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/61huangzhong/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%BB%84%E5%BF%A0",
+      "path": "ol/audio/death/huangzhong.mp3",
+      "destination": "death/huangzhong.ogg",
+      "sha256": "f4641f2146f59eed27a5a17e37d995c18146489bad77f896648eb592b09be7bb"
+    },
+    {
+      "hero": "weiyan",
+      "skill": "kuanggu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/27weiyan/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%AD%8F%E5%BB%B6",
+      "path": "ol/audio/skill/kuanggu1.mp3",
+      "destination": "skill/kuanggu1.ogg",
+      "sha256": "d7ab716c3726f90212c73a426e50385b6d61d064707072043430473ecffc03bf"
+    },
+    {
+      "hero": "weiyan",
+      "skill": "kuanggu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/27weiyan/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%AD%8F%E5%BB%B6",
+      "path": "ol/audio/skill/kuanggu2.mp3",
+      "destination": "skill/kuanggu2.ogg",
+      "sha256": "d46281f77908eb7470315fe186ffd069f979cac353aee582b77aa683beb5c75a"
+    },
+    {
+      "hero": "weiyan",
+      "skill": "death/weiyan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/27weiyan/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%AD%8F%E5%BB%B6",
+      "path": "ol/audio/death/weiyan.mp3",
+      "destination": "death/weiyan.ogg",
+      "sha256": "d79a9473ef33cc2f82b367b00b797bb65033745870f93d910e97a1c3bfbcdd18"
+    },
+    {
+      "hero": "xiaoqiao",
+      "skill": "tianxiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/30xiaoqiao/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%B0%8F%E4%B9%94",
+      "path": "ol/audio/skill/tianxiang1.mp3",
+      "destination": "skill/tianxiang1.ogg",
+      "sha256": "0709cba527f3b38dbb77f234fe1c40abd0719febbc8a9a97f7430f517b409147"
+    },
+    {
+      "hero": "xiaoqiao",
+      "skill": "tianxiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/30xiaoqiao/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%B0%8F%E4%B9%94",
+      "path": "ol/audio/skill/tianxiang2.mp3",
+      "destination": "skill/tianxiang2.ogg",
+      "sha256": "2e482026300287ff5f6db5d9f2b3213d1ec3f9d14b0b9fec5b56d10191e0f22d"
+    },
+    {
+      "hero": "xiaoqiao",
+      "skill": "death/xiaoqiao",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/30xiaoqiao/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%B0%8F%E4%B9%94",
+      "path": "ol/audio/death/xiaoqiao.mp3",
+      "destination": "death/xiaoqiao.ogg",
+      "sha256": "cd691a00ada3c11bb345792bbf8a43882202d3691958cba0fce1449feef65a02"
+    },
+    {
+      "hero": "taishici",
+      "skill": "tianyi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/38taishici/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%AA%E5%8F%B2%E6%85%88",
+      "path": "ol/audio/skill/tianyi1.mp3",
+      "destination": "skill/tianyi1.ogg",
+      "sha256": "27cf5f291e90ea9d883ab3d4c763dc3a1ee5bff818eb38b5f65b19739627e213"
+    },
+    {
+      "hero": "taishici",
+      "skill": "tianyi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/38taishici/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%AA%E5%8F%B2%E6%85%88",
+      "path": "ol/audio/skill/tianyi2.mp3",
+      "destination": "skill/tianyi2.ogg",
+      "sha256": "a094e617d62a5800e6eea2f28994f92be5402d728c96c8651ad033504b5cb5d0"
+    },
+    {
+      "hero": "taishici",
+      "skill": "death/taishici",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/38taishici/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A4%AA%E5%8F%B2%E6%85%88",
+      "path": "ol/audio/death/taishici.mp3",
+      "destination": "death/taishici.ogg",
+      "sha256": "c203aa4afe3f6f8661d582ef0c40cf9da49420fb84f1b8789ec3c5a4b51b2ae4"
+    },
+    {
+      "hero": "pangde",
+      "skill": "mengjin",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/39pangde/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E5%BE%B7",
+      "path": "ol/audio/skill/mengjin1.mp3",
+      "destination": "skill/mengjin1.ogg",
+      "sha256": "e5bc533156feab6bc5f44e709c22bf1093aaeffe603387381ff2bf3a96fc7309"
+    },
+    {
+      "hero": "pangde",
+      "skill": "mengjin",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/39pangde/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E5%BE%B7",
+      "path": "ol/audio/skill/mengjin2.mp3",
+      "destination": "skill/mengjin2.ogg",
+      "sha256": "890100a01cceab3bf687af44029a276f4617f5c091873a182985516431c02f67"
+    },
+    {
+      "hero": "pangde",
+      "skill": "death/pangde",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/39pangde/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E5%BE%B7",
+      "path": "ol/audio/death/pangde.mp3",
+      "destination": "death/pangde.ogg",
+      "sha256": "020389b72ebaa4f391cbad3dad8b82d75beb8172399af1d9e46a0249411aa78d"
+    },
+    {
+      "hero": "yanliangwenchou",
+      "skill": "shuangxiong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/40yanliangwenchou/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%A2%9C%E8%89%AF%E6%96%87%E4%B8%91",
+      "path": "ol/audio/skill/shuangxiong1.mp3",
+      "destination": "skill/shuangxiong1.ogg",
+      "sha256": "29aa4508e920f9ac0e670a0d635969f5e4c0f2955802b5c39ae157d262d7764b"
+    },
+    {
+      "hero": "yanliangwenchou",
+      "skill": "shuangxiong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/40yanliangwenchou/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%A2%9C%E8%89%AF%E6%96%87%E4%B8%91",
+      "path": "ol/audio/skill/shuangxiong2.mp3",
+      "destination": "skill/shuangxiong2.ogg",
+      "sha256": "e4d8662beb2c13b8ede9730f25b98815e6fe857cd01dc0f3b1fbbace35ccebc5"
+    },
+    {
+      "hero": "yanliangwenchou",
+      "skill": "death/yanliangwenchou",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/40yanliangwenchou/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E9%A2%9C%E8%89%AF%E6%96%87%E4%B8%91",
+      "path": "ol/audio/death/yanliangwenchou.mp3",
+      "destination": "death/yanliangwenchou.ogg",
+      "sha256": "885037558e6625658221800118ea541c73c0fe3878eba5252331ce1925f814b5"
+    },
+    {
+      "hero": "yuanshao",
+      "skill": "luanji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/41yuanshao/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%A2%81%E7%BB%8D",
+      "path": "ol/audio/skill/luanji1.mp3",
+      "destination": "skill/luanji1.ogg",
+      "sha256": "a33c1a6164736dedb148c5595354375ed0aa7d1d10b5fe7d6cd04b4f6579d244"
+    },
+    {
+      "hero": "yuanshao",
+      "skill": "luanji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/41yuanshao/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%A2%81%E7%BB%8D",
+      "path": "ol/audio/skill/luanji2.mp3",
+      "destination": "skill/luanji2.ogg",
+      "sha256": "bbf5a3135e915f23129fc8bcabf58d3fcd27c2167ea001c5d16686849a5371c4"
+    },
+    {
+      "hero": "yuanshao",
+      "skill": "xueyi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/41yuanshao/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%A2%81%E7%BB%8D",
+      "path": "ol/audio/skill/xueyi1.mp3",
+      "destination": "skill/xueyi1.ogg",
+      "sha256": "a4fb6030249e0fbc89a3c2b8821695698fdacc4015d26605c99abfc0c6fb6dea"
+    },
+    {
+      "hero": "yuanshao",
+      "skill": "xueyi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/41yuanshao/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%A2%81%E7%BB%8D",
+      "path": "ol/audio/skill/xueyi2.mp3",
+      "destination": "skill/xueyi2.ogg",
+      "sha256": "d97ad23785be04fe8336b11d4b1492e6e87d9b2b3d250c30dca53ddf2d9aa0d0"
+    },
+    {
+      "hero": "yuanshao",
+      "skill": "death/yuanshao",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/41yuanshao/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%A2%81%E7%BB%8D",
+      "path": "ol/audio/death/yuanshao.mp3",
+      "destination": "death/yuanshao.ogg",
+      "sha256": "4c4bae5aadd7c9464a84fea4ad088dfe8072ded06dba102221d229de324187a9"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "leiji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/leiji1.mp3",
+      "destination": "skill/leiji1.ogg",
+      "sha256": "865b77ef7255ea94e4048b25bc9e452e560480f09a50d587b75a40fa33ff001d"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "leiji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/leiji2.mp3",
+      "destination": "skill/leiji2.ogg",
+      "sha256": "f0bbd26ec0109e59a2d36628ad8272ea524de6099621d6d7402bff634044449a"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "guidao",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/guidao1.mp3",
+      "destination": "skill/guidao1.ogg",
+      "sha256": "a10697ff72478b36ed9c2b3205336634b3ef7dae3e492854f50d54d0e519b252"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "guidao",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/guidao2.mp3",
+      "destination": "skill/guidao2.ogg",
+      "sha256": "b9591479d1e2fbb8ae5434de30e7598a952174756312db02d6a1174e32a14fb3"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "huangtian",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill3_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/huangtian1.mp3",
+      "destination": "skill/huangtian1.ogg",
+      "sha256": "d87a83068ce838f62bfd4636ee4b6fb6e795b49f2e2f8159a7787c7aab39462e"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "huangtian",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1skill3_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/skill/huangtian2.mp3",
+      "destination": "skill/huangtian2.ogg",
+      "sha256": "0538c6b6aa7c1c6ae0ee1752b6317c1e741ae785ad0fa1617018973741904769"
+    },
+    {
+      "hero": "zhangjiao",
+      "skill": "death/zhangjiao",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/212zhangjiao/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BC%A0%E8%A7%92",
+      "path": "ol/audio/death/zhangjiao.mp3",
+      "destination": "death/zhangjiao.ogg",
+      "sha256": "2272fdf5373fab0eb09c98e3e03d0417913114d2b2eb9e527baedd902bf18fec"
+    },
+    {
+      "hero": "xuhuang",
+      "skill": "duanliang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/42xuhuang/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BE%90%E6%99%83",
+      "path": "ol/audio/skill/duanliang1.mp3",
+      "destination": "skill/duanliang1.ogg",
+      "sha256": "90cf9de8b5f9c3002e80526aa626cb225caeea6c657868bb6328291d51363c49"
+    },
+    {
+      "hero": "xuhuang",
+      "skill": "duanliang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/42xuhuang/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BE%90%E6%99%83",
+      "path": "ol/audio/skill/duanliang2.mp3",
+      "destination": "skill/duanliang2.ogg",
+      "sha256": "2d622b5a25f51491ab87e542992d4d46251a8709536df9dde5b4da7a5743a196"
+    },
+    {
+      "hero": "xuhuang",
+      "skill": "death/xuhuang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/42xuhuang/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BE%90%E6%99%83",
+      "path": "ol/audio/death/xuhuang.mp3",
+      "destination": "death/xuhuang.ogg",
+      "sha256": "93a331df6ab874682200f56a4efb6d06bc5e9924b7a1cd863c8067edaa30b226"
+    },
+    {
+      "hero": "xunyu",
+      "skill": "quhu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/35xunyu/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%8D%80%E5%BD%A7",
+      "path": "ol/audio/skill/quhu1.mp3",
+      "destination": "skill/quhu1.ogg",
+      "sha256": "1fc0c2de0b861e330af839a3e94eb06ab6bbd18703a596ab6d951461e0580e86"
+    },
+    {
+      "hero": "xunyu",
+      "skill": "quhu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/35xunyu/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%8D%80%E5%BD%A7",
+      "path": "ol/audio/skill/quhu2.mp3",
+      "destination": "skill/quhu2.ogg",
+      "sha256": "838195551dbdde7306dd062ae4a73953bcc8c8fc1449c8c31a48b2cde4552624"
+    },
+    {
+      "hero": "xunyu",
+      "skill": "jieming",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/35xunyu/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%8D%80%E5%BD%A7",
+      "path": "ol/audio/skill/jieming1.mp3",
+      "destination": "skill/jieming1.ogg",
+      "sha256": "d87545c08100af052e6b8daca21b0c5c16d60b56015ec767a1b572ed1ae4a40b"
+    },
+    {
+      "hero": "xunyu",
+      "skill": "jieming",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/35xunyu/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%8D%80%E5%BD%A7",
+      "path": "ol/audio/skill/jieming2.mp3",
+      "destination": "skill/jieming2.ogg",
+      "sha256": "680ffa074d77b7b51bc4f3d579d03d94b660fe1df08baa8fc69e8483c9ab401a"
+    },
+    {
+      "hero": "xunyu",
+      "skill": "death/xunyu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/35xunyu/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%8D%80%E5%BD%A7",
+      "path": "ol/audio/death/xunyu.mp3",
+      "destination": "death/xunyu.ogg",
+      "sha256": "4cda8fec1efbf6d05cb91a74ec353f80abc4429488178aab8dc0aa6414da57d4"
+    },
+    {
+      "hero": "caopi",
+      "skill": "xingshang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/xingshang1.mp3",
+      "destination": "skill/xingshang1.ogg",
+      "sha256": "ae1536f18fa4b6869a5d01fa6252cb23d2ddaf12f0478ddf2f5eff96662ef589"
+    },
+    {
+      "hero": "caopi",
+      "skill": "xingshang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/xingshang2.mp3",
+      "destination": "skill/xingshang2.ogg",
+      "sha256": "408795d94720b1482155fd3b142de3bf4672a64b3cc5bfe79104135cc897d0ef"
+    },
+    {
+      "hero": "caopi",
+      "skill": "fangzhu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/fangzhu1.mp3",
+      "destination": "skill/fangzhu1.ogg",
+      "sha256": "d297dd1ca94b2371da2a7d30d7fea0db4c694b553c9000fadfa315e099c47707"
+    },
+    {
+      "hero": "caopi",
+      "skill": "fangzhu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/fangzhu2.mp3",
+      "destination": "skill/fangzhu2.ogg",
+      "sha256": "7743f2e9921745d024ff42275f6af088e817a6b54d049197801573c22e342940"
+    },
+    {
+      "hero": "caopi",
+      "skill": "songwei",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill3_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/songwei1.mp3",
+      "destination": "skill/songwei1.ogg",
+      "sha256": "236b912f086f5e9af02184e438a68873f9fc992f4ef76ea86f0d5266e60f065e"
+    },
+    {
+      "hero": "caopi",
+      "skill": "songwei",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1skill3_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/skill/songwei2.mp3",
+      "destination": "skill/songwei2.ogg",
+      "sha256": "e4fb7745f34de76a236b857a9c18f5a1901098ba74b05825e7e9874feed332f6"
+    },
+    {
+      "hero": "caopi",
+      "skill": "death/caopi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/43caopi/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E6%9B%B9%E4%B8%95",
+      "path": "ol/audio/death/caopi.mp3",
+      "destination": "death/caopi.ogg",
+      "sha256": "5faee236dd06ce4cb402054d1eadfdddc8b2ff0cdf0547eeed04e62015b2a97c"
+    },
+    {
+      "hero": "pangtong",
+      "skill": "lianhuan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/36pangtong/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E7%BB%9F",
+      "path": "ol/audio/skill/lianhuan1.mp3",
+      "destination": "skill/lianhuan1.ogg",
+      "sha256": "f49960f39fde774e5bdc801cdc84dd54054ff09cb9aabf1c1f4221222f45a228"
+    },
+    {
+      "hero": "pangtong",
+      "skill": "lianhuan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/36pangtong/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E7%BB%9F",
+      "path": "ol/audio/skill/lianhuan2.mp3",
+      "destination": "skill/lianhuan2.ogg",
+      "sha256": "68c42d98f5fe1d2437b39b19d06c5203f5845fd6fee9b59a611df319c598a31f"
+    },
+    {
+      "hero": "pangtong",
+      "skill": "niepan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/36pangtong/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E7%BB%9F",
+      "path": "ol/audio/skill/niepan1.mp3",
+      "destination": "skill/niepan1.ogg",
+      "sha256": "0998f49778a47a919b93ff4d5e1dd4fe31c90c4f7694456d96f03a4df3a52ab6"
+    },
+    {
+      "hero": "pangtong",
+      "skill": "niepan",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/36pangtong/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E7%BB%9F",
+      "path": "ol/audio/skill/niepan2.mp3",
+      "destination": "skill/niepan2.ogg",
+      "sha256": "6e175a12fe0119051e12769931afe1cbdba97e53e5193428cc30d3ca19239e75"
+    },
+    {
+      "hero": "pangtong",
+      "skill": "death/pangtong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/36pangtong/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%BA%9E%E7%BB%9F",
+      "path": "ol/audio/death/pangtong.mp3",
+      "destination": "death/pangtong.ogg",
+      "sha256": "7c601d6d9a51cb8b714b09c508c202c145dec3fb932076c8c358488bb515d385"
+    },
+    {
+      "hero": "menghuo",
+      "skill": "huoshou",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/47menghuo/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%9F%E8%8E%B7",
+      "path": "ol/audio/skill/huoshou1.mp3",
+      "destination": "skill/huoshou1.ogg",
+      "sha256": "fdc89a3518a668c088f4f3c666cd88d3b151dd24a86ad519852946a32ba1a813"
+    },
+    {
+      "hero": "menghuo",
+      "skill": "huoshou",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/47menghuo/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%9F%E8%8E%B7",
+      "path": "ol/audio/skill/huoshou2.mp3",
+      "destination": "skill/huoshou2.ogg",
+      "sha256": "91ccc75817c8bb4cd3daf9ebcaa5f07da7acc0dba9eff1575e976cd964627f09"
+    },
+    {
+      "hero": "menghuo",
+      "skill": "zaiqi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/47menghuo/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%9F%E8%8E%B7",
+      "path": "ol/audio/skill/zaiqi1.mp3",
+      "destination": "skill/zaiqi1.ogg",
+      "sha256": "16407a244307e00f6d40c9d35cf8e47b04cb88b4aa3fb1ff91717aca536777fe"
+    },
+    {
+      "hero": "menghuo",
+      "skill": "zaiqi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/47menghuo/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%9F%E8%8E%B7",
+      "path": "ol/audio/skill/zaiqi2.mp3",
+      "destination": "skill/zaiqi2.ogg",
+      "sha256": "46aee257c0bc2a23567ba5f565eed68fd9fad745b1093fa31966cce4848bffc2"
+    },
+    {
+      "hero": "menghuo",
+      "skill": "death/menghuo",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/47menghuo/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%9F%E8%8E%B7",
+      "path": "ol/audio/death/menghuo.mp3",
+      "destination": "death/menghuo.ogg",
+      "sha256": "0df77688ed3b378f9ecce96a64dc0f4aa2c4d00100fef4765329c4c3cc36fdba"
+    },
+    {
+      "hero": "zhurong",
+      "skill": "juxiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/46zhurong/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E7%A5%9D%E8%9E%8D",
+      "path": "ol/audio/skill/juxiang1.mp3",
+      "destination": "skill/juxiang1.ogg",
+      "sha256": "e5a8ce5ff0e8d8bffe6ccff108521156af67f131b307782328064f82d3bc1525"
+    },
+    {
+      "hero": "zhurong",
+      "skill": "juxiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/46zhurong/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E7%A5%9D%E8%9E%8D",
+      "path": "ol/audio/skill/juxiang2.mp3",
+      "destination": "skill/juxiang2.ogg",
+      "sha256": "bf5787eddf5f135d0c6a5dc819daed7aee80c803e72fa1b8488bf7f5fa02a6f7"
+    },
+    {
+      "hero": "zhurong",
+      "skill": "lieren",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/46zhurong/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E7%A5%9D%E8%9E%8D",
+      "path": "ol/audio/skill/lieren1.mp3",
+      "destination": "skill/lieren1.ogg",
+      "sha256": "7ea631e7d684d92a25925e82099cf2ee176f6ed5e5b2e342e957b08f51e61015"
+    },
+    {
+      "hero": "zhurong",
+      "skill": "lieren",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/46zhurong/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E7%A5%9D%E8%9E%8D",
+      "path": "ol/audio/skill/lieren2.mp3",
+      "destination": "skill/lieren2.ogg",
+      "sha256": "5f919d2abe9905a71930fc3d4cc12f450c899c0d1286a4686adf72bebafbf3d8"
+    },
+    {
+      "hero": "zhurong",
+      "skill": "death/zhurong",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/46zhurong/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E7%A5%9D%E8%9E%8D",
+      "path": "ol/audio/death/zhurong.mp3",
+      "destination": "death/zhurong.ogg",
+      "sha256": "3fd6c60c8d8367662aa8f7c450530d451a9c13fb5dbc3993dcddfb365c860fe5"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "tiaoxin",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/tiaoxin1.mp3",
+      "destination": "skill/tiaoxin1.ogg",
+      "sha256": "0a8caeec7898b8bc2a0c8f80e45275360c50246c181b3cb8e99ec1033eeb1f29"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "tiaoxin",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/tiaoxin2.mp3",
+      "destination": "skill/tiaoxin2.ogg",
+      "sha256": "9d63361763100b918e62089cff79bed0ec882ab6f539fc1ce9ef38475ce8fe99"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "zhiji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/zhiji1.mp3",
+      "destination": "skill/zhiji1.ogg",
+      "sha256": "b8a8c0eed0f82218d7ccb4b7696b88931dfdec76a35acaf4c098f4685a717591"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "zhiji",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/zhiji2.mp3",
+      "destination": "skill/zhiji2.ogg",
+      "sha256": "ab72756978974ea644531d9eda02af464b0b8149356aac49ad5282555ac9364e"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "jiangwei_guanxing",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill3_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/jiangwei_guanxing1.mp3",
+      "destination": "skill/jiangwei_guanxing1.ogg",
+      "sha256": "845ac92ecaff1e916202fc3782d76976909e93f865c6cc06bef625a9670e4aef"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "jiangwei_guanxing",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1skill3_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/skill/jiangwei_guanxing2.mp3",
+      "destination": "skill/jiangwei_guanxing2.ogg",
+      "sha256": "158f7c03b3dba349abdd0d0ecc87beec7bd2d384bcf803b87124708e550f9278"
+    },
+    {
+      "hero": "jiangwei",
+      "skill": "death/jiangwei",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/52jiangwei/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%A7%9C%E7%BB%B4",
+      "path": "ol/audio/death/jiangwei.mp3",
+      "destination": "death/jiangwei.ogg",
+      "sha256": "c9b78af9ca70600379dd5e6ab55d546eaf64b895ac2f249ef93bc0a47d470223"
+    },
+    {
+      "hero": "sunjian",
+      "skill": "yinghun",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/44sunjian/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E5%9D%9A",
+      "path": "ol/audio/skill/yinghun1.mp3",
+      "destination": "skill/yinghun1.ogg",
+      "sha256": "bab8aba4caceccbf880c874da1e0f9253b51842a6c64eb27858ca554995e6459"
+    },
+    {
+      "hero": "sunjian",
+      "skill": "yinghun",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/44sunjian/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E5%9D%9A",
+      "path": "ol/audio/skill/yinghun2.mp3",
+      "destination": "skill/yinghun2.ogg",
+      "sha256": "dbcd3dd37a7a99483d517d365e8cf42c7944cb37e98cf7c9d1fb273d35a28740"
+    },
+    {
+      "hero": "sunjian",
+      "skill": "death/sunjian",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/44sunjian/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E5%9D%9A",
+      "path": "ol/audio/death/sunjian.mp3",
+      "destination": "death/sunjian.ogg",
+      "sha256": "32144d26dc6a0611d97010a043d5ac8acbae2cd6168682300baeeeb3e2968895"
+    },
+    {
+      "hero": "sunce",
+      "skill": "jiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/jiang1.mp3",
+      "destination": "skill/jiang1.ogg",
+      "sha256": "a09960fc0e665b29b6711986b21512a6b9c3dc028306c2aebf4984733634abb3"
+    },
+    {
+      "hero": "sunce",
+      "skill": "jiang",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/jiang2.mp3",
+      "destination": "skill/jiang2.ogg",
+      "sha256": "682971f105a2e86f86286042835874aa25d4e08547a2a6fff0184e33f7a3a5a7"
+    },
+    {
+      "hero": "sunce",
+      "skill": "hunzi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/hunzi1.mp3",
+      "destination": "skill/hunzi1.ogg",
+      "sha256": "519fe39ba5cfaa7b9948b65e68313bf8572b4d37c7beec066e9f66b22197dfb0"
+    },
+    {
+      "hero": "sunce",
+      "skill": "hunzi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/hunzi2.mp3",
+      "destination": "skill/hunzi2.ogg",
+      "sha256": "434dc41c4ee57461902c25db577f6cfa378f8083a159d7a90b15dd72e91ab38f"
+    },
+    {
+      "hero": "sunce",
+      "skill": "zhiba",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill3_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/zhiba1.mp3",
+      "destination": "skill/zhiba1.ogg",
+      "sha256": "235dfd5b80a3f12f50e374ae60195486b6b61a91289b239ec86eb187a342e920"
+    },
+    {
+      "hero": "sunce",
+      "skill": "zhiba",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill3_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/zhiba2.mp3",
+      "destination": "skill/zhiba2.ogg",
+      "sha256": "d072d897e5035b802c704f24fbd0fd42e8eee7092580053028ad7f39695e1b2b"
+    },
+    {
+      "hero": "sunce",
+      "skill": "sunce_yingzi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill4_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/sunce_yingzi1.mp3",
+      "destination": "skill/sunce_yingzi1.ogg",
+      "sha256": "91e58f77ad9b2e7d94aa7cbce19d0d89c3e9a2cf23e273d44c3fb564e6540a96"
+    },
+    {
+      "hero": "sunce",
+      "skill": "sunce_yingzi",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill4_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/sunce_yingzi2.mp3",
+      "destination": "skill/sunce_yingzi2.ogg",
+      "sha256": "b8dde0c9bd4479d50c634a5a3512093827a015481d3333a80c8c30807aff4e1d"
+    },
+    {
+      "hero": "sunce",
+      "skill": "sunce_yinghun",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill5_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/sunce_yinghun1.mp3",
+      "destination": "skill/sunce_yinghun1.ogg",
+      "sha256": "e59efdbbe73237ea63234ccfc4a0bce1f14b6f67e92d8309c92b74cd0b6666a0"
+    },
+    {
+      "hero": "sunce",
+      "skill": "sunce_yinghun",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1skill5_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/skill/sunce_yinghun2.mp3",
+      "destination": "skill/sunce_yinghun2.ogg",
+      "sha256": "9a3ef212f784aca98ad56e1d8ed786e5d40a7ac819e539349055a22a23eeaa93"
+    },
+    {
+      "hero": "sunce",
+      "skill": "death/sunce",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/54sunce/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E5%AD%99%E7%AD%96",
+      "path": "ol/audio/death/sunce.mp3",
+      "destination": "death/sunce.ogg",
+      "sha256": "df8ec9215537d1196c43dd8f21bb8a28f6cfad5cd8a42df5747a00a0840bbb37"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "wansha",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill1_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/wansha1.mp3",
+      "destination": "skill/wansha1.ogg",
+      "sha256": "9d0404cd33d5916e6088aef8a2324486192a409c1763f6a65af440824da6a55a"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "wansha",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill1_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/wansha2.mp3",
+      "destination": "skill/wansha2.ogg",
+      "sha256": "d4ee7a7c70bfc9b696d3a53253bb20d96b69a2780629052716743f58b41f2a6f"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "luanwu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill2_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/luanwu1.mp3",
+      "destination": "skill/luanwu1.ogg",
+      "sha256": "c93edab103378d48a68ec93c2fecc1f6b249ba33afbe3bc5d7806611d6653822"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "luanwu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill2_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/luanwu2.mp3",
+      "destination": "skill/luanwu2.ogg",
+      "sha256": "30eb533b1ec669022d7eaeb748e9062a55471a90da73ee7793e02f26f3232904"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "weimu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill3_1.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/weimu1.mp3",
+      "destination": "skill/weimu1.ogg",
+      "sha256": "4faff43cce08a03d81bf8dcdfe5fa3c8373d006b0fa8359a2cff0aed7c5176d9"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "weimu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1skill3_2.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/skill/weimu2.mp3",
+      "destination": "skill/weimu2.ogg",
+      "sha256": "e4ac22104c5b85de3f87fa59d92fcf786d71312933c3567b413dbf6e9dedc6ca"
+    },
+    {
+      "hero": "jiaxu",
+      "skill": "death/jiaxu",
+      "source": "https://web.sanguosha.com/220/h5_2/res/runtime/pc/voice/spell/48jiaxu/1dead01.mp3",
+      "reference": "https://wiki.biligame.com/sgsol/%E8%B4%BE%E8%AF%A9",
+      "path": "ol/audio/death/jiaxu.mp3",
+      "destination": "death/jiaxu.ogg",
+      "sha256": "77f152b8405b795512156337e809b84b367ca2c279cea072446704d675d90caa"
+    }
+  ],
+  "notes": [
+    {
+      "hero": "xiahouyuan",
+      "without_voice": []
+    },
+    {
+      "hero": "dianwei",
+      "without_voice": []
+    },
+    {
+      "hero": "huangzhong",
+      "without_voice": []
+    },
+    {
+      "hero": "weiyan",
+      "without_voice": []
+    },
+    {
+      "hero": "xiaoqiao",
+      "without_voice": [
+        "红颜"
+      ]
+    },
+    {
+      "hero": "taishici",
+      "without_voice": []
+    },
+    {
+      "hero": "pangde",
+      "without_voice": []
+    },
+    {
+      "hero": "yanliangwenchou",
+      "without_voice": []
+    },
+    {
+      "hero": "yuanshao",
+      "without_voice": []
+    },
+    {
+      "hero": "zhangjiao",
+      "without_voice": []
+    },
+    {
+      "hero": "xuhuang",
+      "without_voice": []
+    },
+    {
+      "hero": "xunyu",
+      "without_voice": []
+    },
+    {
+      "hero": "caopi",
+      "without_voice": []
+    },
+    {
+      "hero": "pangtong",
+      "without_voice": []
+    },
+    {
+      "hero": "menghuo",
+      "without_voice": []
+    },
+    {
+      "hero": "zhurong",
+      "without_voice": []
+    },
+    {
+      "hero": "jiangwei",
+      "without_voice": []
+    },
+    {
+      "hero": "sunjian",
+      "without_voice": []
+    },
+    {
+      "hero": "sunce",
+      "without_voice": []
+    },
+    {
+      "hero": "jiaxu",
+      "without_voice": []
+    }
+  ]
+}
