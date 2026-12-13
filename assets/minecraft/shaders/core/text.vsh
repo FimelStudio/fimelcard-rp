@@ -35,8 +35,19 @@ void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
     vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
     float guiWidth = 2.0 / guiPixel.x;
-    bool isBetterTitle = Position.x < -HUD_MARKER * 0.5 ||
+    // Mods may draw in a translated/scaled coordinate system. A large raw X
+    // is not proof of a HUD marker: preserve anything visible after the vanilla
+    // transform. GUI ModelView transforms with X/Y translation, rotation or
+    // scale are not part of the BetterTitle displacement protocol either.
+    bool vanillaVisibleX = abs(gl_Position.x) <= abs(gl_Position.w);
+    bool hudTransform =
+        all(lessThan(abs(ModelViewMat[0].xy - vec2(1.0, 0.0)), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[1].xy - vec2(0.0, 1.0)), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[2].xy), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[3].xy), vec2(0.00001)));
+    bool hasHudAdvance = Position.x < -HUD_MARKER * 0.5 ||
         Position.x > max(guiWidth + 750.0, HUD_MARKER * 0.5);
+    bool isBetterTitle = hasHudAdvance && hudTransform && !vanillaVisibleX;
     if (isBetterTitle) {
         vec2 titlePos = vec2(1.0, 63.2 * guiPixel.y);
         vec2 origins[10] = vec2[10](
@@ -64,21 +75,6 @@ void main() {
         gl_Position.xy += origins[originIndex] - titlePos;
     }
 
-    // 独立加载探针使用专用颜色 #12FEDC，不参与 BetterTitle 或花火正式面板。
-    // 它只用于确认 core/text 的自定义 GUI 分支正在执行。
-    bool isShaderProbe =
-        Color.r > 0.06 && Color.r < 0.08 &&
-        Color.g > 0.98 &&
-        Color.b > 0.85 && Color.b < 0.88;
-    if (isShaderProbe) {
-        vec2 probePosition = vec2(mod(Position.x, 128.0), mod(Position.y, 16.0));
-        gl_Position = vec4(
-            -0.95 + probePosition.x * guiPixel.x,
-            0.82 + probePosition.y * guiPixel.y,
-            0.0,
-            1.0
-        );
-    }
 #else
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
 #endif
