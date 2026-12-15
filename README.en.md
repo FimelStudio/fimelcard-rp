@@ -1,10 +1,10 @@
 # Fimel Card Resource Pack
 
-[简体中文](README.md) | [English](README.en.md)
+[简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
 The companion resource pack for Fimel Card on Minecraft Java 26.2. Put it in your client's `resourcepacks` directory and enable it. Press `F3+T` after updating.Created by 歪浪Ylong, 水晶Cesmos and 橙子炒面包.
 
-Simplified Chinese and English are included. Select **English (US)** in your client language settings for English in-game text. Players at the same table may use different languages. Card and board textures are not translated. Control hints display your actual key bindings.
+Simplified Chinese, English and Japanese are included. Select **English (US)** in your client language settings for English in-game text. Players at the same table may use different languages. Card and board textures are not translated. Control hints display your actual key bindings.
 
 [Download datapack and resource pack](https://studiofimel.com/works/fimel-card) · [Documentation](https://github.com/FimelStudio/fimelcard-dp/blob/main/docs/README.md) · [Datapack repository](https://github.com/FimelStudio/fimelcard-dp) · [Resource pack repository](https://github.com/FimelStudio/fimelcard-rp)
 
