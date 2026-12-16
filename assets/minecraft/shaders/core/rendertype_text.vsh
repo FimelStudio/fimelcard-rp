@@ -18,11 +18,28 @@ out vec4 vertexColor;
 out vec2 texCoord0;
 
 void main() {
-    // Detect the orthographic GUI projection before decoding panel coordinates.
     if (ProjMat[3][3] == 1.0) {
-        // BetterTitle 26.1 把 X、Y 和锚点全部编码进文字顶点的 X 坐标。
-        // 本版本保留 rendertype_text 入口，与相应版本的原版顶点接口一致。
-        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+    // y_displace adds a signed marker outside ordinary GUI coordinates.
+    // Its inverse removes the same marker after each HUD part. Never apply
+    // the 1500px modulo to tooltips, menus, chat, or other ordinary text.
+    const float HUD_MARKER = 60000.0;
+    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+    vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+    float guiWidth = 2.0 / guiPixel.x;
+    // Mods may draw in a translated/scaled coordinate system. A large raw X
+    // is not proof of a HUD marker: preserve anything visible after the vanilla
+    // transform. GUI ModelView transforms with X/Y translation, rotation or
+    // scale are not part of the BetterTitle displacement protocol either.
+    bool vanillaVisibleX = abs(gl_Position.x) <= abs(gl_Position.w);
+    bool hudTransform =
+        all(lessThan(abs(ModelViewMat[0].xy - vec2(1.0, 0.0)), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[1].xy - vec2(0.0, 1.0)), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[2].xy), vec2(0.00001))) &&
+        all(lessThan(abs(ModelViewMat[3].xy), vec2(0.00001)));
+    bool hasHudAdvance = Position.x < -HUD_MARKER * 0.5 ||
+        Position.x > max(guiWidth + 750.0, HUD_MARKER * 0.5);
+    bool isBetterTitle = hasHudAdvance && hudTransform && !vanillaVisibleX;
+    if (isBetterTitle) {
         vec2 titlePos = vec2(1.0, 63.2 * guiPixel.y);
         vec2 origins[10] = vec2[10](
             titlePos,
@@ -37,7 +54,9 @@ void main() {
             vec2(1.0, 1.0)
         );
 
-        vec2 decodedPosition = Position.xy + vec2(750.0);
+        vec2 decodedPosition = Position.xy;
+        decodedPosition.x -= sign(Position.x) * HUD_MARKER;
+        decodedPosition += vec2(750.0);
         int originIndex = int(mod(floor(decodedPosition.x / 1500.0), 10.0));
         decodedPosition.y -= 0.5 * floor(decodedPosition.x / 15000.0);
         decodedPosition.x = mod(decodedPosition.x, 1500.0);
@@ -45,28 +64,11 @@ void main() {
 
         gl_Position = ProjMat * ModelViewMat * vec4(decodedPosition, Position.z, 1.0);
         gl_Position.xy += origins[originIndex] - titlePos;
-
-        // 独立加载探针使用专用颜色 #12FEDC，不参与 BetterTitle 或花火正式面板。
-        // 它只用于确认 core/text 的自定义 GUI 分支正在执行。
-        bool isShaderProbe =
-            Color.r > 0.06 && Color.r < 0.08 &&
-            Color.g > 0.98 &&
-            Color.b > 0.85 && Color.b < 0.88;
-        if (isShaderProbe) {
-            vec2 probePosition = vec2(mod(Position.x, 128.0), mod(Position.y, 16.0));
-            gl_Position = vec4(
-                -0.95 + probePosition.x * guiPixel.x,
-                0.82 + probePosition.y * guiPixel.y,
-                0.0,
-                1.0
-            );
-        }
-    } else {
-        gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
     }
 
+    } else { gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0); }
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
-    vertexColor = Color * sample_lightmap(Sampler2, UV2);
+    vertexColor = Color * texelFetch(Sampler2, UV2 / 16, 0);
     texCoord0 = UV0;
 }
