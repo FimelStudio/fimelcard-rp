@@ -28,7 +28,7 @@ layout(location = 2) out vec4 vertexColor;
 layout(location = 3) out vec2 texCoord0;
 
 void main() {
-#if defined(IS_GUI)
+#if !defined(AFFECTED_BY_FOG_AND_LIGHT)
     // y_displace adds a signed marker outside ordinary GUI coordinates.
     // Its inverse removes the same marker after each HUD part. Never apply
     // the 1500px modulo to tooltips, menus, chat, or other ordinary text.
@@ -48,7 +48,7 @@ void main() {
         all(lessThan(abs(ModelViewMat[3].xy), vec2(0.00001)));
     bool hasHudAdvance = Position.x < -HUD_MARKER * 0.5 ||
         Position.x > max(guiWidth + 750.0, HUD_MARKER * 0.5);
-    bool isBetterTitle = hasHudAdvance && hudTransform && !vanillaVisibleX;
+    bool isBetterTitle = ProjMat[3][3] == 1.0 && hasHudAdvance && hudTransform && !vanillaVisibleX;
     if (isBetterTitle) {
         vec2 titlePos = vec2(1.0, 63.2 * guiPixel.y);
         vec2 origins[10] = vec2[10](
