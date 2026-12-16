@@ -69,6 +69,6 @@ void main() {
     } else { gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0); }
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
-    vertexColor = Color * texelFetch(Sampler2, UV2 / 16, 0);
+    vertexColor = Color * sample_lightmap(Sampler2, UV2);
     texCoord0 = UV0;
 }
